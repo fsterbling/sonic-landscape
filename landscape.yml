@@ -1,0 +1,400 @@
+landscape:
+  # ====================================================================
+  # MEMBERS
+  # ====================================================================
+  - category: SONiC Members
+    subcategories:
+
+      # ----- Premier -----
+      - subcategory: Premier
+        items:
+          - name: Alibaba
+            homepage_url: https://www.alibaba.com
+            logo: alibaba.svg
+
+          - name: Arista Networks
+            homepage_url: https://www.arista.com
+            logo: arista.svg
+
+          - name: Broadcom
+            homepage_url: https://www.broadcom.com
+            logo: broadcom.svg
+
+          - name: Celestica
+            homepage_url: https://www.celestica.com
+            logo: celestica.svg
+
+          - name: Cisco
+            homepage_url: https://www.cisco.com
+            logo: cisco.svg
+
+          - name: Dell Technologies
+            homepage_url: https://www.dell.com
+            logo: dell.svg
+
+          - name: Google
+            homepage_url: https://www.google.com
+            logo: google.svg
+
+          - name: Hangzhou Supranett
+            homepage_url: https://www.supranett.com
+            logo: supranett.svg
+
+          - name: Marvell
+            homepage_url: https://www.marvell.com
+            logo: marvell.svg
+            crunchbase: https://www.crunchbase.com/organization/marvell-technology-group
+
+          - name: Microsoft
+            homepage_url: https://www.microsoft.com
+            logo: microsoft.svg
+
+          - name: Nexthop AI
+            homepage_url: https://nexthop.ai
+            logo: nexthop_ai.svg
+
+          - name: Nokia
+            homepage_url: https://www.nokia.com
+            logo: nokia.svg
+
+          - name: NVIDIA
+            homepage_url: https://www.nvidia.com
+            logo: nvidia.svg
+
+          - name: Upscale AI
+            homepage_url: https://www.upscaleai.com
+            logo: upscale_ai.svg
+
+      # ----- General -----
+      - subcategory: General
+        items:
+          - name: Aria Networks
+            homepage_url: https://www.arianetworks.com
+            logo: aria_networks.svg
+
+          - name: Asterfusion Data Technologies
+            homepage_url: https://cloudswit.ch
+            logo: asterfusion.svg
+
+          - name: Aviz Networks
+            homepage_url: https://aviznetworks.com
+            logo: aviz_networks.svg
+
+          - name: BE Networks
+            homepage_url: https://be-net.com
+            logo: be_networks.svg
+
+          - name: Denvr Dataworks
+            homepage_url: https://www.denvrdata.com
+            logo: denvr_dataworks.svg
+
+          - name: Dorado Software
+            homepage_url: https://www.doradosoftware.com
+            logo: dorado_software.svg
+
+          - name: Edgecore Networks
+            homepage_url: https://www.edge-core.com
+            logo: edgecore.svg
+
+          - name: Exaware
+            homepage_url: https://www.exaware.com
+            logo: exaware.svg
+
+          - name: Hedgehog
+            homepage_url: https://www.hedgehog.cloud
+            logo: hedgehog.svg
+
+          - name: iA cloud
+            homepage_url: https://iacloud.kr
+            logo: ia_cloud.svg
+
+          - name: Juniper Networks
+            homepage_url: https://www.juniper.net
+            logo: juniper.svg
+
+          - name: Larch Networks
+            homepage_url: https://www.larch-networks.com
+            logo: larch_networks.svg
+
+          - name: Micas Networks
+            homepage_url: https://www.micasnetworks.com
+            logo: micas_networks.svg
+
+          - name: Netweb Technologies
+            homepage_url: https://www.netwebindia.com
+            logo: netweb.svg
+
+          - name: PalCNetworks
+            homepage_url: https://www.palcnetworks.com
+            logo: palcnetworks.svg
+
+          - name: PANTHEON.tech
+            homepage_url: https://pantheon.tech
+            logo: pantheon_tech.svg
+
+          - name: PLVision
+            homepage_url: https://plvision.eu
+            logo: plvision.svg
+
+          - name: STORDIS
+            homepage_url: https://www.stordis.com
+            logo: stordis.svg
+
+          - name: Sumitomo Electric Industries
+            homepage_url: https://global-sei.com
+            logo: sumitomo_electric.svg
+
+          - name: TeraHop
+            homepage_url: https://www.terahop.com
+            logo: terahop.svg
+
+      # ----- Associate -----
+      - subcategory: Associate
+        items:
+          - name: Abater Foundation
+            homepage_url: https://abater.io
+            logo: abater_foundation.svg
+            crunchbase: https://www.crunchbase.com/organization/abater-foundation
+
+          - name: BDBOS
+            homepage_url: https://www.bdbos.bund.de
+            logo: bdbos.svg
+            organization:
+              name: Federal Agency for Public Safety Digital Radio (BDBOS)
+
+          - name: CMKL University
+            homepage_url: https://www.cmkl.ac.th
+            logo: cmkl_university.svg
+            organization:
+              name: CMKL University
+
+          - name: EPFL
+            homepage_url: https://www.epfl.ch
+            logo: epfl.svg
+            organization:
+              name: École Polytechnique Fédérale de Lausanne
+
+          - name: University of Rome Tor Vergata
+            homepage_url: https://www.uniroma2.it
+            logo: uniroma2.svg
+            organization:
+              name: University of Rome Tor Vergata
+
+  # NOS SOFTWARE / Technology-stack items — not all entries are companies.
+  - category: Network Configuration & Orchestration
+    subcategories:
+      - subcategory: Configuration Management
+        items:
+          - name: Ansible
+            homepage_url: https://www.ansible.com
+            logo: ansible.svg
+            repo_url: https://github.com/ansible/ansible
+            project: incubating
+
+          - name: SONiC Management Framework
+            homepage_url: https://github.com/sonic-net/sonic-mgmt-framework
+            logo: sonic_mgmt_framework.svg
+            repo_url: https://github.com/sonic-net/sonic-mgmt-framework
+
+      - subcategory: Orchestration
+        items:
+          - name: SONiC Management Container
+            homepage_url: https://github.com/sonic-net/sonic-mgmt-common
+            logo: sonic_mgmt_common.svg
+            repo_url: https://github.com/sonic-net/sonic-mgmt-common
+
+      - subcategory: Telemetry & Observability
+        items:
+          - name: SONiC Telemetry
+            homepage_url: https://github.com/sonic-net/sonic-telemetry
+            logo: sonic_telemetry.svg
+            repo_url: https://github.com/sonic-net/sonic-telemetry
+
+  - category: Configuration & Telemetry
+    subcategories:
+      - subcategory: Management Interfaces
+        items:
+          - name: gNMI
+            homepage_url: https://github.com/openconfig/gnmi
+            logo: gnmi.svg
+            repo_url: https://github.com/openconfig/gnmi
+
+          - name: OpenConfig
+            homepage_url: https://www.openconfig.net
+            logo: openconfig.svg
+            repo_url: https://github.com/openconfig
+
+          - name: SNMP
+            homepage_url: https://www.ietf.org/rfc/rfc3411.txt
+            logo: snmp.svg
+
+          - name: RESTCONF
+            homepage_url: https://datatracker.ietf.org/doc/html/rfc8040
+            logo: restconf.svg
+
+          - name: NETCONF
+            homepage_url: https://datatracker.ietf.org/doc/html/rfc6241
+            logo: netconf.svg
+
+  - category: Database & State Sharing
+    subcategories:
+      - subcategory: Datastore
+        items:
+          - name: Redis
+            homepage_url: https://redis.io
+            logo: redis.svg
+            repo_url: https://github.com/redis/redis
+
+          - name: SWSS (Switch State Service)
+            homepage_url: https://github.com/sonic-net/sonic-swss
+            logo: swss.svg
+            repo_url: https://github.com/sonic-net/sonic-swss
+
+  - category: Chip Management
+    subcategories:
+      - subcategory: Hardware Abstraction
+        items:
+          - name: SAI (Switch Abstraction Interface)
+            homepage_url: https://github.com/opencomputeproject/SAI
+            logo: sai.svg
+            repo_url: https://github.com/opencomputeproject/SAI
+            description: >
+              Specification that defines the API to provide a vendor-independent
+              way of controlling forwarding elements in a uniform manner.
+
+          - name: SAI Redis
+            homepage_url: https://github.com/sonic-net/sonic-sairedis
+            logo: sairedis.svg
+            repo_url: https://github.com/sonic-net/sonic-sairedis
+
+  # NOS HARDWARE - This file currently lists only member-affiliated hardware.
+  - category: Chip Vendors
+    subcategories:
+      - subcategory: ASIC Vendors
+        items:
+          - name: Broadcom (StrataXGS / Tomahawk / Trident / Jericho)
+            homepage_url: https://www.broadcom.com/products/ethernet-connectivity/switching
+            logo: broadcom.svg
+
+          - name: Cisco Silicon One
+            homepage_url: https://www.cisco.com/site/us/en/products/networking/silicon-one/index.html
+            logo: cisco.svg
+
+          - name: Marvell (Teralynx / Prestera)
+            homepage_url: https://www.marvell.com/products/switching.html
+            logo: marvell.svg
+
+          - name: NVIDIA Spectrum
+            homepage_url: https://www.nvidia.com/en-us/networking/ethernet-switching/
+            logo: nvidia.svg
+
+  - category: System Vendors
+    subcategories:
+      - subcategory: Switch Hardware
+        items:
+          - name: Arista
+            homepage_url: https://www.arista.com/en/products/networking-platforms
+            logo: arista.svg
+
+          - name: Celestica
+            homepage_url: https://www.celestica.com
+            logo: celestica.svg
+
+          - name: Cisco
+            homepage_url: https://www.cisco.com/c/en/us/products/switches/index.html
+            logo: cisco.svg
+
+          - name: Dell
+            homepage_url: https://www.dell.com/en-us/work/shop/networking-products
+            logo: dell.svg
+
+          - name: Edgecore Networks
+            homepage_url: https://www.edge-core.com
+            logo: edgecore.svg
+
+          - name: Micas Networks
+            homepage_url: https://www.micasnetworks.com
+            logo: micas_networks.svg
+
+          - name: Nokia
+            homepage_url: https://www.nokia.com/networks/data-center/data-center-switching/
+            logo: nokia.svg
+
+          - name: STORDIS
+            homepage_url: https://www.stordis.com
+            logo: stordis.svg
+
+  # PRODUCTS & SOLUTIONS - SONiC-related solutions from members only.
+  - category: Distributions
+    subcategories:
+      - subcategory: Community
+        items:
+          - name: SONiC (Community)
+            homepage_url: https://sonicfoundation.dev
+            logo: sonic.svg
+            repo_url: https://github.com/sonic-net/SONiC
+            description: The upstream community SONiC NOS.
+
+      - subcategory: Commercial Distributions
+        items:
+          - name: Aviz Open Networking Enterprise Suite (ONES)
+            homepage_url: https://aviznetworks.com/products/
+            logo: aviz_ones.svg
+            
+          - name: Broadcom Enterprise SONiC
+            homepage_url: https://www.broadcom.com/products/ethernet-connectivity/software/enterprise-sonic
+
+          - name: Dell Enterprise SONiC
+            homepage_url: https://www.dell.com/en-us/dt/networking/enterprise-sonic.htm
+            logo: dell_enterprise_sonic.svg
+
+          - name: NVIDIA Pure SONiC
+            homepage_url: https://www.nvidia.com/en-us/networking/ethernet-switching/sonic/
+            logo: nvidia_pure_sonic.svg
+
+  - category: Management & Operations
+    subcategories:
+      - subcategory: NMS / Operations Platforms
+        items:
+          - name: Aviz ONES Cloud
+            homepage_url: https://aviznetworks.com
+            logo: aviz_ones_cloud.svg
+
+          - name: Dorado RedCell
+            homepage_url: https://doradosoftware.com
+            logo: dorado_redcell.svg
+
+          - name: Hedgehog Open Network Fabric
+            homepage_url: https://hedgehog.cloud
+            logo: hedgehog_fabric.svg
+          
+          - name: PANTHEON.tech SandWork
+            homepage_url: https://pantheon.tech/products/sandwork
+            logo: sandwork.svg
+
+  - category: Services & Integration
+    subcategories:
+      - subcategory: Professional Services
+        items:
+          - name: PLVision SONiC Services
+            homepage_url: https://plvision.eu
+            logo: plvision_services.svg
+
+  # CONTRIBUTORS
+  - category: Contributing Organizations
+    subcategories:
+      - subcategory: Upstream Contributors
+        items: []
+        # Populate via TSC/Outreach review with non-member orgs that
+        # contribute significant upstream code or resources.
+        # Example placeholder structure:
+        # - name: Example Org
+        #   homepage_url: https://example.org
+        #   logo: example.svg
+
+  - category: Individual Contributors
+    subcategories:
+      - subcategory: Top Maintainers
+        items: []
+        # "Wall of Fame" recognition section
+        # Mechanism for selection TBD by TSC/Outreach Group.
